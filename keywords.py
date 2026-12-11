@@ -54,7 +54,7 @@ KEYWORDS = [
     "Ketadiganlar", "Termiz Sariosiyo Uzun Taxi chati", "почта керак ", "+998905303368",
     "O'yinchoqlar dunyosi farzandlarimiz uchun", "@Sanoqchi_robot", "dastafka xizmati mavjud", "OVOZ BERISH", "OVOZ BERISH TUGASHIGA 1 KUN QOLD", "🔴BARCHA TO'LOVLAR KAFOLATLANGAN 00:00 GACHA BOSVOLILAR", "OVOZ BERISH UCHUN BOSING", "OVOZ",
     "Guruhlarga xabar yuborish endi avtomatik!", "@taksi_supF", "Botni olish uchun lichkaga yozing", "xabar yuborish", "Botni olish uchun", "🎁 15 kun bepu", "👩🏽‍🦱- Мангаям берчи линкини 🥹🙈", "@SuperDefenderBot", "👩🏽‍🦱- Яқинда нолиб юрудинку,эрим беъэтибор,гул тугул сўраган пулимниям бермиди деб 🙄", "👩🏽- 👇🏽👇🏽мана тезро уланвол лекин хич кимга айтма 🤫", "🏠 УЙДАГИ ОДДИЙЛИК ҚАДРИ",
-    "«Оила — инсоннинг энг биринчи мактаби ва энг сокин паноҳидир.»", "@shamsiddindevs", "menda kanal bor"
+    "«Оила — инсоннинг энг биринчи мактаби ва энг сокин паноҳидир.»", "@shamsiddindevs", "menda kanal bor", "menda taksi kanali bor,", "menda taksi kanali bor, yo'lovchilar ko'p,"
 ]
 
 # Diqqat: aniq telefon raqamlar va bir martalik reklama ID'lari ro'yxatdan olib
